@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "SmartClipper",
+  "version": "2.0",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "trigger_clipper": {
+      "suggested_key": {
+        "default": "Ctrl+P",
+        "mac": "Command+P"
+      },
+      "description": "剪藏当前页面"
+    }
+  },
+  "host_permissions": ["<all_urls>"]
+}
